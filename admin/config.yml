@@ -1,0 +1,25 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# After a save/publish in the CMS, Netlify rebuilds and runs `npm run build`
+# (see netlify.toml), which regenerates blog.html and blog/*.html from these files.
+publish_mode: simple
+media_folder: "assets/img/blog"
+public_folder: "/assets/img/blog"
+
+collections:
+  - name: "blog"
+    label: "Blog"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Fecha", name: "date", widget: "datetime", format: "YYYY-MM-DD" }
+      - { label: "Categoría", name: "tag", widget: "select", options: ["Food Service", "Retail", "Sostenibilidad", "BioPrint", "Novedades"] }
+      - { label: "Resumen (aparece en el listado)", name: "excerpt", widget: "text" }
+      - { label: "Imagen destacada", name: "thumbnail", widget: "image" }
+      - { label: "Descripción SEO (opcional)", name: "metaDescription", widget: "string", required: false }
+      - { label: "Contenido", name: "body", widget: "markdown" }

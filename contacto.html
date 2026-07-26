@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contacto | BioPack Chile</title>
+<meta name="description" content="Contáctanos y cotiza tu proyecto de packaging compostable para Food Service, Retail o marca propia. Respuesta rápida por WhatsApp, email o formulario." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-contacts">
+      <a href="mailto:ventas@biopackchile.com"><i class="ph ph-envelope"></i> ventas@biopackchile.com</a>
+      <a href="tel:+56961898293"><i class="ph ph-phone"></i> +56 9 6189 8293</a>
+    </div>
+    <div class="topbar-contacts">
+      <a href="https://www.instagram.com/biopackchile_/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/88949635" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.png" alt="BioPack Chile" />
+    </a>
+    <nav class="main-nav" data-main-nav>
+      <ul>
+        <li><a class="nav-link" href="index.html">Inicio</a></li>
+        <li><a class="nav-link" href="nosotros.html">Quiénes Somos</a></li>
+        <li><a class="nav-link" href="food-service.html">Food Service</a></li>
+        <li><a class="nav-link" href="retail.html">Retail</a></li>
+        <li><a class="nav-link" href="servicios.html">Servicios</a></li>
+        <li><a class="nav-link" href="sostenibilidad.html">Sostenibilidad</a></li>
+        <li><a class="nav-link" href="blog.html">Blog</a></li>
+        <li><a class="nav-link active" href="contacto.html">Contacto</a></li>
+      </ul>
+      <div class="header-ctas">
+        <a class="btn btn-dark-outline btn-outline-desktop" href="https://meetings.hubspot.com/michael-hernandez4" target="_blank" rel="noopener">Agenda una reunión</a>
+        <a class="btn btn-primary" href="#lead">Cotiza tu proyecto</a>
+      </div>
+    </nav>
+    <button class="menu-toggle" data-menu-toggle aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+    <span class="eyebrow">Contacto</span>
+    <h1>Hablemos de tu proyecto de packaging</h1>
+    <p>Escríbenos por el canal que prefieras y te responderemos a la brevedad.</p>
+  </div>
+</div>
+
+<section class="lead-section" id="lead">
+  <div class="container">
+    <div class="lead-wrap">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,0.14); color:#fff;">Cotiza tu proyecto</span>
+        <h2>Cuéntanos qué necesitas y te enviamos una propuesta</h2>
+        <p>Completa el formulario y nuestro equipo comercial te contactará para entender tu proyecto y proponerte la mejor solución de packaging.</p>
+        <ul class="lead-benefits">
+          <li>Respuesta de un ejecutivo comercial</li>
+          <li>Muestras y asesoría de personalización (BioPrint)</li>
+          <li>Cotización según volumen y canal (Food Service / Retail)</li>
+        </ul>
+        <div style="margin-top:28px; display:flex; flex-direction:column; gap:14px;">
+          <a class="btn btn-whatsapp" href="https://wa.me/56961898293" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <a class="btn btn-outline" href="https://meetings.hubspot.com/michael-hernandez4" target="_blank" rel="noopener">Agenda una reunión</a>
+          <a class="btn btn-outline" href="mailto:ventas@biopackchile.com">Escríbenos a ventas@biopackchile.com</a>
+        </div>
+      </div>
+      <form class="lead-form" data-lead-form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="nombre">Nombre*</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+          <div class="form-field">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="canal">Canal de interés</label>
+          <select id="canal" name="canal">
+            <option value="food-service">Food Service</option>
+            <option value="retail">Retail</option>
+            <option value="marca-propia">Marca Propia / BioPrint</option>
+            <option value="no-se">Aún no sé</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="mensaje">Cuéntanos tu proyecto</label>
+          <textarea id="mensaje" name="mensaje" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+        <p class="form-note">Al enviar aceptas ser contactado por nuestro equipo comercial.</p>
+        <div class="form-success">¡Gracias! Recibimos tu solicitud y te contactaremos pronto.</div>
+        <div class="form-error"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Encuéntranos</span>
+      <h2>Los Militares 4611, Las Condes, Región Metropolitana</h2>
+    </div>
+    <div style="border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);">
+      <iframe
+        title="Ubicación BioPack Chile"
+        src="https://www.google.com/maps?q=Los+Militares+4611,+Las+Condes,+Santiago,+Chile&output=embed"
+        width="100%" height="380" style="border:0; display:block;" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="BioPack Chile" />
+        <p>Packaging compostable para Food Service, Retail y marcas que quieren crecer de forma responsable.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/biopackchile_/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="https://www.linkedin.com/company/88949635" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Canales</h4>
+        <ul>
+          <li><a href="food-service.html">Food Service</a></li>
+          <li><a href="retail.html">Retail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="marca-propia.html">BioPrint</a></li>
+          <li><a href="servicios.html">Asesoría y diseño</a></li>
+          <li><a href="servicios.html">Producción y despacho</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="nosotros.html">Quiénes somos</a></li>
+          <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:ventas@biopackchile.com">ventas@biopackchile.com</a></li>
+          <li><a href="tel:+56961898293">+56 9 6189 8293</a></li>
+          <li>Los Militares 4611, Las Condes, RM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BioPack Chile. Todos los derechos reservados.</span>
+      <span>Envíos a todo el país</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/56961898293" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
